@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Hosting Sederhana</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Website GitHub Hosting</p>
+      <h1>Solusi Sederhana untuk Setup & Backend</h1>
+      <p>Website ini hadir dengan fitur setup, biaya, banwich, dan backend agar kamu bisa langsung pakai di GitHub Pages.</p>
+      <a class="button" href="#setup">Mulai Sekarang</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="setup" class="section card">
+      <h2>1. Setup GitHub Hosting</h2>
+      <p>Ikuti langkah sederhana ini untuk deploy website statis ke <strong>GitHub Pages</strong>:</p>
+      <ol>
+        <li>Buat repository baru di GitHub.</li>
+        <li>Upload file <code>index.html</code>, <code>styles.css</code>, dan <code>script.js</code>.</li>
+        <li>Aktifkan GitHub Pages di pengaturan repository.</li>
+        <li>Pilih branch <code>main</code> dan folder <code>/ (root)</code>.</li>
+        <li>Simpan, lalu buka URL GitHub Pages yang diberikan.</li>
+      </ol>
+      <p>Website ini sudah siap dipakai sebagai template dasar.</p>
+    </section>
+
+    <section id="biaya" class="section card alternate">
+      <h2>2. Biaya</h2>
+      <p>GitHub Pages adalah layanan gratis untuk hosting website statis. Ini membuat biaya menjadi sangat rendah:</p>
+      <ul>
+        <li><strong>Hosting:</strong> Gratis</li>
+        <li><strong>Domain GitHub Pages:</strong> <code>https://username.github.io/repository</code></li>
+        <li><strong>Custom domain:</strong> opsional, biasanya biaya domain terpisah.</li>
+      </ul>
+      <p>Jadi kamu bisa fokus membuat konten tanpa biaya server.</p>
+    </section>
+
+    <section id="banwich" class="section card">
+      <h2>3. Banwich</h2>
+      <p>Bagian ini menunjukkan fitur khusus "banwich" yang bisa digunakan sebagai contoh layanan atau menu.</p>
+      <div class="grid">
+        <article class="feature-box">
+          <h3>Menu Banwich</h3>
+          <p>Banwich adalah menu spesial dengan bahan sederhana tetapi rasa enak. Cocok untuk jualan online atau presentasi proyek.</p>
+        </article>
+        <article class="feature-box">
+          <h3>Paket Layanan</h3>
+          <p>Kamu bisa menampilkan paket seperti banwich premium, banwich ekonomis, dan banwich custom sesuai kebutuhan pengguna.</p>
+        </article>
+        <article class="feature-box">
+          <h3>Contoh Tampilan</h3>
+          <p>Tampilan bisa dipakai sebagai katalog produk atau layanan kreatif di website GitHub Pages kamu.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="backend" class="section card alternate">
+      <h2>4. Backend</h2>
+      <p>GitHub Pages hanya untuk website statis. Jika butuh backend, gunakan layanan tambahan seperti:</p>
+      <ul>
+        <li><strong>Firebase</strong> (hosting + fungsi cloud)</li>
+        <li><strong>Netlify</strong> atau <strong>Vercel</strong> untuk fungsi serverless</li>
+        <li><strong>API eksternal</strong> untuk menyimpan data atau membuat form kontak</li>
+      </ul>
+      <p>Untuk contoh sederhana, kami sertakan skrip interaktif ringan di frontend.</p>
+    </section>
+
+    <section id="demo" class="section card">
+      <h2>Demo Interaktif</h2>
+      <p>Masukkan nama kamu untuk melihat contoh respons sederhana dari website statis ini.</p>
+      <div class="form-group">
+        <label for="nameInput">Nama:</label>
+        <input id="nameInput" type="text" placeholder="Tuliskan namamu..." />
+        <button id="greetButton">Tampilkan Pesan</button>
+      </div>
+      <p id="greetMessage" class="message"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Template GitHub Pages sederhana. Ubah konten atau gaya sesuai kebutuhan.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
